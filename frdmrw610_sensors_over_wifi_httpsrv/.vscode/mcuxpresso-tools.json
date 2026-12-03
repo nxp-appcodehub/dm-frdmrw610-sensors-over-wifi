@@ -1,0 +1,16 @@
+{
+  "version": "25.3",
+  "toolchainPath": "",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-v2-freestanding",
+  "projectName": "frdmrw610fml_sensors_over_wifi_httpsrv",
+  "sdk": {
+    "path": "",
+    "version": "26.12.0",
+    "boardId": "frdmrw610fml",
+    "deviceId": "RW610",
+    "coreId": "cm33"
+  }
+}

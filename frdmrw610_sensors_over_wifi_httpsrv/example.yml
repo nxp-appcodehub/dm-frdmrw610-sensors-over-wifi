@@ -1,0 +1,25 @@
+wifi_httpsrv:
+  boards:
+    frdmrw612:
+    - -armgcc@debug
+    - -armgcc@release
+    - -iar@debug
+    - -iar@release
+    - -mdk@debug
+    - -mdk@release
+  contents:
+    document:
+      brief: The wifi_httpsrv demo application demonstrates an HTTPServer on the lwIP
+        TCP/IP stack with FreeRTOS over wi-fi. The user uses an Internet browser to
+        send a request for connection. The board acts as an HTTP server and sends
+        a Webpage back to the PC.
+      category: wifi_examples
+      example_readme:
+      - examples/wifi_examples/wifi_httpsrv/readme.md
+      - ${board_root}/${board}/wifi_examples/common/wifi_examples_readme.md
+      - ${board_root}/${board}/wifi_examples/readme_modules.md
+      - ${board_root}/${board}/examples_shared_readme.md
+      name: wifi_httpsrv${core_id_suffix_name}
+    meta_path: examples/wifi_examples/wifi_httpsrv
+    project-root-path: boards/${board}/wifi_examples/wifi_httpsrv/${multicore_foldername}
+  section-type: freestanding_application
